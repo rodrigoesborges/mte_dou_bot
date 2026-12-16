@@ -42,7 +42,7 @@ def get_texts(site, process=True):
             if flag:
                 with open('README.md', 'w') as writer:
                     writer.writelines(
-                        """ ### Ipea DOU bot data\n This is an attempt to automate changes of personnel at an specific federal entity in Brazil: Ipea\n 
+                        """ ### MTE DOU bot data\n This is an attempt to automate changes of personnel at an specific federal entity in Brazil: Ministry of Labour and Employment\n 
                         Very last change: \n \t """
                     )
                     today = datetime.date.today()
@@ -104,7 +104,7 @@ def get_main_text(text, db='dou.csv', path=''):
 if __name__ == '__main__':
     s = 2
     dt = 'semana'
-    org = 'ipea'
+    org = 'Ministério do Trabalho e Emprego'
 
     query = building_query(s, dt, org)
     txts = get_texts(query)
