@@ -1,6 +1,6 @@
-name: run_ipea_dou_bot
+name: run_mte_dou_bot
 # With suggestions from github.com/MarketingPipeline
-run-name: ${{ github.actor }} keeps updated with DOU changes at Ipea
+run-name: ${{ github.actor }} keeps updated with DOU changes at MTE
 on: 
   schedule:
     - cron: '30 10 * * 1-5'
